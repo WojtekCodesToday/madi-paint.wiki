@@ -13,3 +13,5 @@ To download the editor, go to code
 and click [Download ZIP]
 
 ![downloadzip](https://u.cubeupload.com/Wojtek_Game/79Zrzutekranu202206121.png)
+
+Otherwise you just click [here](https://github.com/WojtekCodesToday/madi-paint/archive/refs/heads/gh-pages.zip)
