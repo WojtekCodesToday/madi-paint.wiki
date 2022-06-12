@@ -10,7 +10,7 @@ Just a quick notes:
 
 * The **Colour Picker** is used to get _colours_ from the position of your pointer
 
-* The colour from the cursor will be shown in the bottom ([bar](https://github.com/WojtekCodesToday/madi-paint/wiki/_new#the-bar))
+* The colour from the cursor will be shown in the bottom ([bar](https://github.com/WojtekCodesToday/madi-paint/wiki/Colour-Picker#the-bar))
 
 
 
